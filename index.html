@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Inackorderingsavtal – häst</title>
+<title>Inackorderingsavtal – RingstadStallarna för Häst</title>
 <style>
 :root{--g:#2f5d3a;--g2:#e8f0ea;--ink:#1f2a22;--mut:#6b7a70;--line:#d5ded8;--bad:#c0392b;--bg:#f4f6f4}
 *{box-sizing:border-box}
@@ -116,11 +116,14 @@ canvas{width:100%;height:130px;border:1px dashed #9aa9a0;border-radius:8px;backg
 <div class="grid">
  <label>Avgift per månad (kr) *<input name="avgift" type="number" min="0" inputmode="decimal" required></label>
  <label>Moms<select name="moms"><option>Inklusive moms</option><option>Exklusive moms</option><option>Momsfri</option></select></label>
- <label>Faktura förfaller senast (dag i månaden)<input name="dag" type="number" min="1" max="31" value="25"></label>
+ <label>Faktura förfaller senast (dag i månaden)
+<input name="dag" type="number" min="1" max="31" value="29">
+</label>
+
  <label>Deposition / förskott (kr)<input name="depo" type="number" min="0" value="0"></label>
  <div class="full">
   <label>Betalningssätt</label>
-  <div class="inv"><span style="font-size:22px">🧾</span><div><b>Faktura</b><div class="note" style="margin:0">Faktura skickas månadsvis i förskott till hästägarens e-postadress.</div></div></div>
+  <div class="inv"><span style="font-size:22px">🧾</span><div><b>Faktura</b><div class="note" style="margin:0">Faktura skickas 15:e varje månad i förskott till hästägarens e-postadress/postadress.</div></div></div>
   <input type="hidden" name="betalsatt" value="Faktura">
  </div>
 </div>
@@ -128,9 +131,18 @@ canvas{width:100%;height:130px;border:1px dashed #9aa9a0;border-radius:8px;backg
 <h2>5. Vad ingår i avgiften</h2>
 <h3>Ingår som standard</h3>
 <div class="checks">
- <span class="chk">✓ Box / plats</span><span class="chk">✓ Grovfoder (hösilage/ensilage)</span><span class="chk">✓ Rasthagar</span>
- <span class="chk">✓ Ridbana / paddock</span><span class="chk">✓ Spolplatta</span><span class="chk">✓ El och vatten (kall + varm)</span><span class="chk">✓ Sadelkammare + hyllor</span>
+ <span class="chk">✓ Box / plats</span>
+ <span class="chk">✓ 8kg Grovfoder (hösilage/ensilage)</span>
+ <span class="chk">✓ Rasthagar</span>
+ <span class="chk">✓ Morgonutsläpp</span>
+ <span class="chk">✓ Morgonfodring</span>
+ <span class="chk">✓ Lunchfodring</span>
+ <span class="chk">✓ Ridbana / paddock</span>
+ <span class="chk">✓ Spolplatta</span>
+ <span class="chk">✓ El och vatten (kall + varm)</span>
+ <span class="chk">✓ Sadelkammare + hyllor</span>
 </div>
+
 <h3>Tillval <span style="font-weight:400;color:var(--mut)">(tillkommer mot extra avgift – bocka i det som gäller)</span></h3>
 <div class="checks">
  <label class="chk"><input type="checkbox" name="tv_stro"> Strö</label>
@@ -149,7 +161,8 @@ canvas{width:100%;height:130px;border:1px dashed #9aa9a0;border-radius:8px;backg
 <li><b>Ansvar.</b> Stallägaren ansvarar för skador på hästen endast om de orsakats av stallägarens grova vårdslöshet eller uppsåt. Hästägaren ansvarar för skador som hästen eller hästägaren orsakar på person, andra hästar, byggnader eller utrustning. Ridning, hantering och vistelse i stallet sker på egen risk.</li>
 <li><b>Egen utrustning.</b> Hästägaren ansvarar för sin utrustning (sadlar, täcken, grimmor m.m.). Stallägaren ansvarar inte för stöld, skada eller förlust av egendom.</li>
 <li><b>Ordningsregler.</b> Hästägaren följer stallets ordningsregler, inklusive regler om rökförbud, hundar, barn, städning, ridtider samt användning av bana, ridhus och hagar. Brott mot ordningsregler kan leda till uppsägning.</li>
-<li><b>Prisjustering.</b> Avgiften kan justeras vid ändrade kostnader för foder, strö, el eller liknande. Ändring ska meddelas skriftligen minst två (2) månader i förväg.</li>
+<li><b>Kompletterande regler.</b> Detta avtal utgör en del av villkoren för uppstallning. Hästägaren förbinder sig även att följa Ringstad Stallarnas gällande ordningsregler, säkerhetsföreskrifter och övriga stallregler. Dessa dokument utgör kompletterande avtalsvillkor och kan uppdateras vid behov. Vid konflikt mellan detta avtal och gällande lag gäller svensk lag.</li>
+ <li><b>Prisjustering.</b> Avgiften kan justeras vid ändrade kostnader för foder, strö, el eller liknande. Ändring ska meddelas skriftligen minst två (2) månader i förväg.</li>
 <li><b>Betalning.</b> Betalning sker mot faktura som skickas till hästägarens e-postadress enligt punkt 4. Vid försenad betalning har stallägaren rätt till dröjsmålsränta enligt räntelagen samt skälig ersättning för påminnelse- och inkassokostnader. Vid betalningsdröjsmål över 30 dagar har stallägaren rätt att säga upp avtalet.</li>
 <li><b>Uppsägning.</b> Avtalet kan sägas upp skriftligen av båda parter med den uppsägningstid som anges i punkt 3, räknat från den sista dagen i den månad uppsägningen görs. Full avgift enligt punkt 4 ska betalas under hela uppsägningstiden, även om hästen flyttas tidigare. Vid avtal på bestämd tid gäller avtalet till slutdatum om inte annat överenskommits.</li>
 <li><b>Avflyttning.</b> Vid avflyttning ska hästen och all utrustning hämtas senast sista avtalsdagen. Kvarlämnad häst eller utrustning efter avtalstidens slut kan debiteras med dagsavgift, och stallägaren har rätt att vidta skäliga åtgärder för hästens välfärd på hästägarens bekostnad.</li>
@@ -159,8 +172,11 @@ canvas{width:100%;height:130px;border:1px dashed #9aa9a0;border-radius:8px;backg
 <li><b>Ändringar och tvist.</b> Ändringar och tillägg ska vara skriftliga och undertecknade av båda parter. Tvist ska i första hand lösas genom samtal, i andra hand av allmän domstol med svensk lag tillämplig.</li>
 </ol>
 
-<h2>7. Övriga överenskommelser</h2>
-<textarea name="ovrigt"></textarea>
+<h2>7. särskilda överenskommelser</h2>
+ <p class="note">
+Här kan parterna skriva in eventuella särskilda överenskommelser som kompletterar detta avtal.
+</p>
+ <textarea name="ovrigt"></textarea>
 
 <h2>8. Underskrifter</h2>
 <p style="font-size:14px">Detta avtal har upprättats i två likalydande exemplar, varav parterna tagit var sitt.</p>
